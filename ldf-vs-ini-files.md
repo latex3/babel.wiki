@@ -1,0 +1,9 @@
+## Incompatibilities
+
+`galician` and `spanish` are not compatible, because they define a macro with the same name.
+
+## ldf files not working with some engine
+
+`hebrew`. Doesn’t work with `luatex`. Recently, an error was added to inform it’s not compatible with this engine. Very likely, this idea, ie, raising error or warnings, can be extended to other problematic cases.
+
+
