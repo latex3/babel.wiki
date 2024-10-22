@@ -16,5 +16,9 @@
 
 * `ethiop`
 
+## Stubs
+
+There are now ‘stubs’ for many languages. They has been generated automatically: https://latex3.github.io/babel/guides/index-locale.html . Since the pages are hosted in GitHub, pull requests are possible: https://github.com/latex3/babel/tree/docs.
+
 
 
